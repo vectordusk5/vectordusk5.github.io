@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伦埋电视_伦埋电视直播源_伦埋电视在线观看</title>
+<meta name="description" content="伦埋电视是专注高清直播与点播的电视服务平台，提供伦埋电视直播源、伦埋电视在线观看、栏目回看与遥控投屏，稳定流畅，全终端可用。">
+<meta name="keywords" content="伦埋电视,伦埋电视直播源,伦埋电视在线观看,伦埋电视app,伦埋电视ipv6">
+<meta name="author" content="伦埋电视">
+<meta name="theme-color" content="#123b6d">
+<meta property="og:title" content="伦埋电视_伦埋电视直播源_伦埋电视在线观看">
+<meta property="og:description" content="伦埋电视是专注高清直播与点播的电视服务平台，提供稳定直播源、栏目回看与投屏体验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "伦埋电视",
+  "url": "https://www.lunmaitv.example/",
+  "description": "伦埋电视是专注高清直播与点播的电视服务平台，提供伦埋电视直播源、伦埋电视在线观看、栏目回看与遥控投屏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "伦埋电视",
+    "url": "https://www.lunmaitv.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lunmaitv.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123b6d;
+  --brand-2:#1f6fb2;
+  --brand-3:#4ea3e0;
+  --accent:#f0a202;
+  --accent-2:#ff7a45;
+  --ink:#132033;
+  --ink-2:#40506b;
+  --line:#dbe4f0;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,59,109,.10);
+  --shadow-2:0 18px 44px rgba(18,59,109,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:12px;top:12px}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,111,178,.35);
+}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:#e8f1fb;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .7rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(78,163,224,.28),transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,rgba(240,162,2,.20),transparent 62%),
+    linear-gradient(160deg,#0e2f57 0%,#123b6d 45%,#1a4f8a 100%);
+  color:#eaf3ff;padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:.2rem 0 .9rem;color:#fff;
+}
+.hero h1 span{color:#ffd166}
+.hero p{color:#c8dcf4;margin:0 0 1.3rem;max-width:44rem}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  color:#e6f1ff;font-size:.82rem;padding:.25rem .7rem;border-radius:999px;font-weight:600;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.15rem;border-radius:12px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ffb824);color:#3a2600;box-shadow:0 10px 22px rgba(240,162,2,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(240,162,2,.45);color:#3a2600}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-line:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-2px)}
+.hero-screen{
+  background:#0a2340;border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:.8rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.36);
+}
+.hero-screen .frame{border-radius:12px;overflow:hidden;position:relative;background:#05192e;aspect-ratio:16/9}
+.hero-screen .frame img{width:100%;height:100%;object-fit:cover;opacity:.94}
+.hero-screen .frame::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 45%,rgba(5,25,46,.82));
+}
+.hero-screen .play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:64px;height:64px;border-radius:50%;background:rgba(240,162,2,.92);color:#2a1c00;
+  display:grid;place-items:center;font-size:1.1rem;font-weight:800;z-index:2;
+  box-shadow:0 0 0 10px rgba(240,162,2,.18);
+  animation:pulse 2.6s infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 8px rgba(240,162,2,.18)}50%{box-shadow:0 0 0 16px rgba(240,162,2,.05)}}
+.hero-screen .cap{
+  position:absolute;left:.9rem;bottom:.75rem;z-index:2;color:#eaf3ff;font-size:.86rem;font-weight:700;
+}
+/* Sections */
+section{padding:clamp(2.2rem,4.4vw,3.6rem) 0}
+.sec-head{max-width:790px;margin-bottom:1.6rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+  background:#e6f1fb;padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:.1rem 0 .6rem;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.45;margin:.2rem 0 .5rem;color:var(--ink)}
+p{margin:0 0 .9rem;color:var(--ink-2)}
+.lead{font-size:1.03rem;color:#33465f}
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#bcd5f0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f1fb,#cfe4f9);color:var(--brand);font-size:1.1rem;font-weight:800;
+  margin-bottom:.7rem;
+}
+.card p:last-child{margin-bottom:0}
+/* 直播源筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.1rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-3);outline:2px solid #cfe4f9}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.active:hover{color:#fff}
+.channel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.channel{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.channel:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
+.channel figure{margin:0;position:relative;aspect-ratio:16/9;background:#0a2340;overflow:hidden}
+.channel figure img{width:100%;height:100%;object-fit:cover}
+.channel .live{
+  position:absolute;top:.55rem;left:.55rem;background:#ff3b3b;color:#fff;font-size:.72rem;font-weight:800;
+  padding:.12rem .5rem;border-radius:999px;letter-spacing:.5px;
+}
+.channel .body{padding:.85rem .9rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.channel .body h3{font-size:1rem;margin:0}
+.channel .meta{font-size:.8rem;color:#7a8aa5}
+.channel .tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.2rem}
+.tag{font-size:.72rem;background:#eef4fb;color:#3d5f8a;border-radius:6px;padding:.1rem .45rem;font-weight:700}
+.channel-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .5rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini-btn.on{background:#fff4e0;border-color:var(--accent);color:#8a5a00}
+.mini-btn.liked{background:#ffe9ef;border-color:#ff8fa3;color:#c0264a}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:#6b7d99;background:#fff}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1rem;width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(31,111,178,.35);
+}
+.step h3{margin-top:.7rem;font-size:1rem}
+.step p{font-size:.92rem;margin-bottom:0}
+/* article/news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow);transition:.2s;
+}
+.news-item:hover{border-left-color:var(--accent-2);transform:translateX(3px)}
+.news-item .date{font-size:.82rem;color:#7a8aa5;font-weight:700}
+.news-item h3{font-size:1.02rem}
+.news-item p:last-child{margin-bottom:0}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;box-shadow:var(--shadow);
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:.98rem;list-style:none;display:flex;gap:.6rem;align-items:flex-start}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:#e6f1fb;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.faq details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+.faq details p{margin:.7rem 0 0;font-size:.95rem}
+/* CTA */
+.cta-box{
+  background:linear-gradient(140deg,#123b6d,#1f6fb2 60%,#2f8ecb);
+  color:#eaf3ff;border-radius:22px;padding:clamp(1.6rem,3.4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow-2);
+}
+.cta-box h2{color:#fff}
+.cta-box p{color:#c9dcf3}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.cta-form input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#b9d0ea}
+.cta-form input:focus{outline:2px solid #ffd166;border-color:#ffd166}
+/* footer */
+footer{background:#0e2b4d;color:#b9cde4;margin-top:1rem;padding:2.2rem 0 1.2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer a{color:#b9cde4;font-size:.9rem}
+footer a:hover{color:#ffd166}
+footer p{color:#9fb8d3;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9c6;
+}
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,24,43,.62);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem 1.4rem 1.2rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);position:relative;
+}
+.modal h3{color:var(--brand);margin-top:0}
+.modal .close{
+  position:absolute;right:.8rem;top:.7rem;border:none;background:#eef4fb;color:#3d5f8a;width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800;font-family:inherit;
+}
+.modal .close:hover{background:#dbe8f7}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.94rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0e2b4d;color:#eaf3ff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-2);
+  display:none;place-items:center;z-index:90;font-family:inherit;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand);color:#fff}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .channel-grid{grid-template-columns:repeat(3,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .8rem;flex-direction:column;align-items:stretch;
+    box-shadow:0 18px 28px rgba(18,59,109,.14);margin-left:0;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem;border-radius:10px}
+  .channel-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:1.8rem}
+}
+@media (max-width:460px){
+  .channel-grid{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="伦埋电视首页">
+      <span class="mark" aria-hidden="true">伦埋</span>伦埋电视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">平台概览</a>
+      <a href="#features">核心优势</a>
+      <a href="#live">直播源</a>
+      <a href="#guide">观赛指南</a>
+      <a href="#news">最新资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">高清直播</span>
+          <span class="badge">IPv6 加速</span>
+          <span class="badge">多终端同步</span>
+        </div>
+        <h1>伦埋电视：让每一个<img src="https://picsum.photos/seed/lunmai1/20/20" alt="伦埋电视高清画面示意" style="display:inline;vertical-align:-2px;border-radius:4px">夜晚都值得守在屏幕前</h1>
+        <p>伦埋电视是一款面向家庭客厅与移动场景的高清电视服务平台，整合稳定直播源、栏目回看、清晰度自适应与遥控投屏能力。无论你习惯在电视盒子、智能电视还是手机上收看，伦埋电视都能提供流畅、低延迟、易操作的观看体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">浏览直播源</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <div class="hero-screen" aria-hidden="true">
+        <div class="frame">
+          <img src="https://picsum.photos/seed/lunmaitv-hero/960/540" alt="伦埋电视在线观看界面展示客厅大屏播放效果">
+          <span class="play">▶</span>
+          <span class="cap">伦埋电视 · 大屏直播画面</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">PLATFORM OVERVIEW</span>
+        <h2>平台概览：伦埋电视为什么被越来越多家庭选择</h2>
+        <p class="lead">伦埋电视从“稳定”与“顺手”两个维度重构看电视这件事。平台将公开直播源进行定时探测、健康度打分与线路优选，把原本零散难用的地址整理成一份随时可查的清单，再通过统一的播放内核完成清晰度切换、字幕适配与断流重连。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>线路健康度监控</h3>
+          <p>伦埋电视对每一条直播源进行分钟级探测，记录延迟、码率与丢包情况。系统会自动将异常线路降权，把更稳定的通道推到列表前列，减少观众手动试错的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>清晰度智能切换</h3>
+          <p>弱网环境下自动回落至标清，网络恢复后平滑回到高清或超清，不需要观众反复手动调整。伦埋电视在线观看时以观感连续为先，尽量不让画面出现长时间卡顿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>跨终端一致体验</h3>
+          <p>手机、平板、智能电视与电视盒子的操作逻辑保持一致，收藏与观看记录跟随账号同步。换一台设备继续看，进度与偏好仍然留在熟悉的位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">CORE ADVANTAGES</span>
+        <h2>核心优势：直播源、回看与投屏的完整闭环</h2>
+        <p class="lead">很多电视应用只解决了“能播”，伦埋电视更关心“长期好播”。我们把线路治理、节目编排与设备协同放在同一套体系里，让日常观看变成一件不必费力的事。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>直播源治理：从可用到好用</h3>
+          <p>伦埋电视直播源经过三轮筛选：第一轮验证连通性与编码格式，第二轮评估连续播放的稳定性，第三轮结合地域网络情况给出推荐排序。列表默认显示最近可用且延迟较低的线路，同时保留该频道的备用通道，遇到突发断流可一键切换。</p>
+        </article>
+        <article class="card">
+          <h3>栏目回看：错过也不遗憾</h3>
+          <p>对于错过直播时段的观众，伦埋电视提供 72 小时内的栏目回看能力，支持按节目名、栏目名与日期检索。回看内容同样经过清晰度自适应处理，并在片尾自动给出下一期推荐，方便连续追看。</p>
+        </article>
+        <article class="card">
+          <h3>遥控投屏：大屏小屏无缝切换</h3>
+          <p>在手机上浏览直播源时，可直接把画面投到客厅电视，声音与画面保持同步；离开展厅时点击“接回手机”，播放不会中断。伦埋电视的投屏协议兼容常见智能电视与电视盒子，无需额外安装复杂组件。</p>
+        </article>
+        <article class="card">
+          <h3>轻量内核：低配设备也流畅</h3>
+          <p>播放内核针对老旧盒子做了内存与解码优化，启动时间更短，长时间挂机不易发热掉帧。伦埋电视在保证画面质量的同时控制资源占用，让家里一台老设备也能重新回到客厅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="live">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">LIVE SOURCES</span>
+        <h2>伦埋电视直播源：按分类筛选，找到当晚想看的频道</h2>
+        <p class="lead">下方整理了一批常用频道与线路样本。你可以用关键词搜索，也可以点击分类标签筛选；每条目都标注了清晰度、延迟与是否支持回看，方便快速判断。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="直播源筛选">
+        <input type="search" id="sourceSearch" placeholder="搜索频道或线路，例如：体育、新闻、超清" aria-label="搜索伦埋电视直播源">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="news" type="button">新闻</button>
+        <button class="chip" data-cat="sports" type="button">体育</button>
+        <button class="chip" data-cat="movie" type="button">影剧</button>
+        <button class="chip" data-cat="kids" type="button">少儿</button>
+        <button class="chip" data-cat="local" type="button">地方台</button>
+      </div>
+
+      <div class="channel-grid" id="channelGrid">
+        <article class="channel" data-cat="news" data-name="伦埋新闻综合台">
+          <figure><img src="https://picsum.photos/seed/lm-news1/600/338" alt="伦埋电视新闻综合台直播画面截图"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋新闻综合台</h3>
+            <div class="meta">1080P · 延迟 1.8s · 支持回看</div>
+            <div class="tags"><span class="tag">新闻</span><span class="tag">IPv6</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋新闻综合台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="sports" data-name="伦埋体育赛事台">
+          <figure><img src="https://picsum.photos/seed/lm-sport/600/338" alt="伦埋电视体育赛事台直播球赛画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋体育赛事台</h3>
+            <div class="meta">1080P · 延迟 2.4s · 多机位</div>
+            <div class="tags"><span class="tag">体育</span><span class="tag">超清</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋体育赛事台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="movie" data-name="伦埋影剧剧场台">
+          <figure><img src="https://picsum.photos/seed/lm-film/600/338" alt="伦埋电视影剧剧场台播放影视剧画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋影剧剧场台</h3>
+            <div class="meta">1080P · 延迟 2.0s · 回看 72h</div>
+            <div class="tags"><span class="tag">影剧</span><span class="tag">回看</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">74</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋影剧剧场台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="kids" data-name="伦埋少儿动画台">
+          <figure><img src="https://picsum.photos/seed/lm-kids/600/338" alt="伦埋电视少儿动画台播放动画片画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋少儿动画台</h3>
+            <div class="meta">720P · 延迟 1.6s · 家长模式</div>
+            <div class="tags"><span class="tag">少儿</span><span class="tag">护眼</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">61</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋少儿动画台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="local" data-name="伦埋城市生活台">
+          <figure><img src="https://picsum.photos/seed/lm-city/600/338" alt="伦埋电视城市生活台播放本地资讯画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋城市生活台</h3>
+            <div class="meta">1080P · 延迟 1.9s · 地方资讯</div>
+            <div class="tags"><span class="tag">地方台</span><span class="tag">生活</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">53</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋城市生活台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="news" data-name="伦埋财经观察台">
+          <figure><img src="https://picsum.photos/seed/lm-fin/600/338" alt="伦埋电视财经观察台播放财经节目画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋财经观察台</h3>
+            <div class="meta">1080P · 延迟 2.2s · 支持回看</div>
+            <div class="tags"><span class="tag">新闻</span><span class="tag">财经</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">48</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋财经观察台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="movie" data-name="伦埋纪录人文台">
+          <figure><img src="https://picsum.photos/seed/lm-doc/600/338" alt="伦埋电视纪录人文台播放纪录片画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋纪录人文台</h3>
+            <div class="meta">1080P · 延迟 2.6s · 4K 试播</div>
+            <div class="tags"><span class="tag">影剧</span><span class="tag">纪录</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">39</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋纪录人文台">复制线路</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="sports" data-name="伦埋乒乓羽毛球台">
+          <figure><img src="https://picsum.photos/seed/lm-ping/600/338" alt="伦埋电视乒乓羽毛球台播放比赛画面"><span class="live">LIVE</span></figure>
+          <div class="body">
+            <h3>伦埋乒乓羽毛球台</h3>
+            <div class="meta">720P · 延迟 1.5s · 弱网友好</div>
+            <div class="tags"><span class="tag">体育</span><span class="tag">标清</span></div>
+            <div class="channel-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">34</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-name="伦埋乒乓羽毛球台">复制线路</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的频道，试着换个关键词，或清空筛选查看全部伦埋电视直播源。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">HOW TO USE</span>
+        <h2>观赛指南：四步完成伦埋电视在线观看</h2>
+        <p class="lead">首次使用不需要复杂配置，按照下面的顺序操作，通常在两分钟内就能看到画面。若中途切换网络，伦埋电视会自动重新握手线路。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>获取入口</h3>
+          <p>在智能电视应用商店、电视盒子或手机端找到伦埋电视入口，完成安装与首次启动授权。</p>
+        </article>
+        <article class="step">
+          <h3>选择直播源</h3>
+          <p>进入直播源列表，用分类标签或搜索框定位频道，参考延迟与清晰度标注选择主线路。</p>
+        </article>
+        <article class="step">
+          <h3>调整画质与投屏</h3>
+          <p>根据带宽在超清与高清之间切换；需要大屏观看时，点击投屏把画面同步到客厅电视。</p>
+        </article>
+        <article class="step">
+          <h3>收藏与回看</h3>
+          <p>把常看的频道加入收藏，错过直播时在回看列表中按日期与栏目补齐内容，观看记录自动保存。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>网络建议：有线优先，IPv6 更稳</h3>
+          <p>客厅电视尽量使用网线连接，减少同频段无线干扰；若家庭宽带已开启 IPv6，伦埋电视会优先走 IPv6 通道，延迟通常更低。遇到画面轮播加载缓慢时，可在设置中开启“低码率优先”，先保证流畅再追求画质。</p>
+        </article>
+        <article class="card">
+          <h3>设备建议：中低配盒子同样可用</h3>
+          <p>对于运行内存 1GB 及以上的电视盒子，建议关闭后台常驻应用，并将伦埋电视的解码模式设为硬件优先。较新的智能电视可直接开启 4K 输出，在片源支持时获得更细腻的细节表现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">NEWS & NOTES</span>
+        <h2>最新资讯：伦埋电视的线路更新与功能日志</h2>
+        <p class="lead">平台持续对直播源做清洗与补充，同时收集观众反馈优化播放体验。以下为本期整理的功能与线路动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="date">2026-12-02</div>
+          <h3>体育赛事直播源完成第二轮扩容</h3>
+          <p>针对周末赛事高峰，伦埋电视对体育类频道的备用线路进行了扩容，新增多条低延迟通道，并在赛事时段提高健康度探测频率，减少多人同时观看时的拥塞。</p>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-28</div>
+          <h3>回看功能支持按栏目连续追看</h3>
+          <p>栏目回看列表新增“下一期”提示，观看完一期内容后可直接跳转至后续节目，同时保留原清晰度设置，避免每次进入都重新选择画质。</p>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-21</div>
+          <h3>投屏握手优化，切换时间缩短</h3>
+          <p>伦埋电视改进了手机与电视之间的投屏握手流程，首次连接时间平均缩短，断连后的自动重连成功率也有所提升，适合厨房、卧室来回走动时使用。</p>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-15</div>
+          <h3>地方台线路健康度评分上线</h3>
+          <p>地方台频道开始展示综合健康度评分，涵盖连续可用时长、平均延迟与历史断流次数，帮助观众在同类线路中快速做出选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>常见问题：关于伦埋电视直播源与观看体验</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>伦埋电视直播源为什么会偶尔需要重新切换？</summary>
+          <p>直播源受网络路由、编码调整与源站维护影响，状态会动态变化。伦埋电视会保留同一频道的多条备用线路，遇到断流时先自动重连，仍失败则提示切换到健康度更高的备用通道。</p>
+        </details>
+        <details>
+          <summary>伦埋电视在线观看需要什么网络条件？</summary>
+          <p>标清与高清线路在常规家庭宽带下即可稳定播放；超清建议使用 20Mbps 以上的带宽，并尽量使用有线连接或 5GHz 无线。若页面加载缓慢，可先降低清晰度或开启低码率优先模式。</p>
+        </details>
+        <details>
+          <summary>为什么部分频道提示“暂无可用线路”？</summary>
+          <p>通常表示该频道当时所有线路都在维护或探测异常。建议稍后刷新列表，或查看同类频道临时观看；系统恢复后会自动把线路重新放回列表。</p>
+        </details>
+        <details>
+          <summary>伦埋电视支持哪些设备？</summary>
+          <p>目前覆盖主流智能电视、电视盒子、手机与平板。同一账号下收藏与观看记录可同步，跨设备继续观看无需重新搜索频道。</p>
+        </details>
+        <details>
+          <summary>如何反馈线路问题或提交新的直播源？</summary>
+          <p>页面底部提供投稿与反馈入口，填写频道名称、线路地址与现象描述即可。工作人员会整理后进入下一轮线路健康度评估。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>加入伦埋电视的观众共建计划</h2>
+          <p>如果你发现某条线路长期稳定，或者希望我们补充某个地域频道，欢迎通过下面的表单提交。被采纳的线路将进入公开列表，并标注来源为观众共建。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subscribeForm">
+            <input type="email" id="subEmail" placeholder="填写邮箱，接收线路更新通知" aria-label="填写邮箱">
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <p style="font-size:.85rem;margin-top:.7rem">提交即表示同意接收伦埋电视的线路与功能更新邮件，可随时取消。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>伦埋电视</h3>
+        <p>专注高清直播与点播的电视服务平台，提供稳定直播源、栏目回看与遥控投屏，让客厅屏幕重新变得有用。</p>
+        <p style="margin-top:.6rem"><a href="#top">返回页面顶部</a></p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <p style="display:grid;gap:.4rem">
+          <a href="#intro">平台概览</a>
+          <a href="#features">核心优势</a>
+          <a href="#live">直播源列表</a>
+          <a href="#guide">观赛指南</a>
+        </p>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <p style="display:grid;gap:.4rem">
+          <a href="#faq">常见问题</a>
+          <a href="#news">最新资讯</a>
+          <a href="#contact">投稿与反馈</a>
+          <a href="#live">搜索直播源</a>
+        </p>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <p style="display:grid;gap:.4rem">
+          <span>线路每周定时巡检</span>
+          <span>支持 72 小时回看</span>
+          <span>多终端同步收藏</span>
+          <span>移动端与电视端一致体验</span>
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 伦埋电视 内容服务示例站</span>
+      <span>关键词：伦埋电视 直播源 在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交直播源或问题反馈</h3>
+    <p style="font-size:.92rem">请填写频道名称、线路地址或问题现象，我们会尽快整理并加入线路健康度评估。</p>
+    <form id="feedbackForm">
+      <label for="fbChannel" style="font-size:.86rem;font-weight:700">频道名称</label>
+      <input id="fbChannel" type="text" placeholder="例如：伦埋体育赛事台">
+      <label for="fbContent" style="font-size:.86rem;font-weight:700">线路地址或问题描述</label>
+      <textarea id="fbContent" placeholder="例如：某线路在晚间 20:00 后频繁缓冲"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 直播源搜索与分类筛选 */
+  var grid = document.getElementById('channelGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.channel'));
+  var searchInput = document.getElementById('sourceSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var textOk = !q || card.dataset.name.toLowerCase().indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选直播源');
+    }
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已为该频道点赞' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('fav-btn')){
+      var fav = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入伦埋电视收藏列表' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var name = btn.dataset.name || '伦埋电视直播源';
+      var text = name + ' · 伦埋电视直播源（示例地址）';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制“' + name + '”线路信息');
+        }, function(){
+          showToast('复制失败，请手动选择');
+        });
+      } else {
+        showToast('已复制“' + name + '”线路信息');
+      }
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写正确的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，线路更新将发送至 ' + email);
+    subForm.reset();
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var closeBtn = document.getElementById('modalClose');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('fbChannel').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  /* 从常见问题区域触发投稿入口 */
+  var faqLast = document.querySelector('.faq details:last-child summary');
+  if(faqLast){
+    faqLast.addEventListener('click', function(){
+      showToast('可在页面底部打开反馈弹窗提交线路');
+    });
+  }
+  var feedbackForm = document.getElementById('feedbackForm');
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ch = document.getElementById('fbChannel').value.trim();
+    var ct = document.getElementById('fbContent').value.trim();
+    if(!ch || !ct){
+      showToast('请完整填写频道名称与问题描述');
+      return;
+    }
+    closeModal();
+    feedbackForm.reset();
+    showToast('反馈已提交，感谢你帮助伦埋电视改进线路');
+  });
+  /* 页脚投稿入口 */
+  var contactLink = document.querySelector('a[href="#contact"]');
+  if(contactLink){
+    contactLink.addEventListener('click', function(){
+      setTimeout(openModal, 380);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = navAnchors.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
